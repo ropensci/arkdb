@@ -1,3 +1,7 @@
+# arkdb 0.0.20
+
+- fix `local_db()` example, which set `ARKDB_HOME` to `tempdir()` and collided with the `duckdb` directory that duckdb >= 2.0 creates there.
+
 # arkdb 0.0.19
 
 - patch tsv read 

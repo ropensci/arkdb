@@ -16,3 +16,4 @@
 ^vignettes/articles$
 pkgdown
 ^\.github$
+^DISCLOSURE\.md$
